@@ -1,0 +1,10 @@
+birthday1 = "2001-1-20"
+birthday2 = "2002-2-23"
+birthday3 = "2003-3-25"
+birthday4 = "2004-4-28"
+birthday5 = "2005-5-26"
+print("Birthday 1:", birthday1)
+print("Birthday 2:", birthday2)
+print("Birthday 3:", birthday3)
+print("Birthday 4:", birthday4)
+print("Birthday 5:", birthday5)
